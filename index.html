@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Cheet Sheet</title>
+<meta name="claude:search" content="A collection of UI design cheat sheets showing do's and don'ts as live, animated examples. Each topic, from spacing, buttons and forms to color, typography, accessibility, motion and UX writing, pairs a bad and a good mini interface side by side. A bold blue hero has a drag-to-compare sign-up form. Like a design best-practices poster or style guide that moves.">
+<meta name="description" content="Do's and don'ts of interface design, shown as live animated examples.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="hero band">
+  <div class="wrap">
+    <div>
+      <div class="brand">The Cheet Sheet</div>
+      <h1>Do's and don'ts of interface design, shown live.</h1>
+      <p>Cheat sheets for product designers. Each rule plays out as a tiny working interface, the wrong way next to the right way.</p>
+    </div>
+
+    <div class="cmp" id="cmp" style="--x:50%">
+      <div class="side good">
+        <h4>Create your account</h4>
+        <p class="sub">Takes about a minute.</p>
+        <label>Full name</label><div class="fi">Sam Rivera</div>
+        <label>Email</label><div class="fi">sam@mail.com</div>
+        <label>ZIP code</label><div class="fi sm">94110</div>
+        <div class="go" style="margin-top:22px">Create account</div>
+        <div class="alt">I already have an account</div>
+      </div>
+      <div class="side bad" aria-hidden="true">
+        <h4>Sign up now</h4>
+        <p class="sub">please complete all required fields *</p>
+        <div class="row"><div class="fi">First name *</div><div class="fi">Last name *</div></div>
+        <div class="row"><div class="fi">E-mail *</div><div class="fi">ZIP *</div></div>
+        <div class="row"><div class="fi">Password *</div><div class="fi">Confirm *</div></div>
+        <div class="bt"><span style="background:#ff8a00">Submit</span><span style="background:#9b51e0">Cancel</span><span style="background:#5ee3c1">Reset</span></div>
+      </div>
+      <span class="tag n">Don't</span><span class="tag y">Do</span>
+      <input id="cmp-r" type="range" min="0" max="100" value="50" aria-label="Compare the don't and do versions of a sign-up form">
+      <div class="bar"></div>
+    </div>
+  </div>
+</header>
+
+<div class="topics"><nav id="topics" aria-label="Cheat sheets"></nav></div>
+
+<main id="sheets"></main>
+
+<footer class="band">
+  <div class="wrap">
+    <p><b>The Cheet Sheet</b> is a design project by <a href="https://mackenzieraeclark.github.io/">Mackenzie Clark</a>. Built with plain HTML, CSS and JavaScript. Every example respects your reduced motion setting.</p>
+    <a href="#topics">Back to the sheets</a>
+  </div>
+</footer>
+
+<script src="js/sheets.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
